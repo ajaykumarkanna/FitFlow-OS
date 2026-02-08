@@ -1,0 +1,7 @@
+{
+  "name": "FitFlow OS",
+  "description": "A personal fitness command center with gamification, habit tracking, and deep linking.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
